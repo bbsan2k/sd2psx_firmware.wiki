@@ -1,5 +1,3 @@
-# Assembly
-
 Once you receive your PCBs, they will contain some additional spacers JLCPCB used for part placement.
 
 ![PCB_1](images/PCB_1.jpeg)

@@ -1,8 +1,6 @@
-# Ordering
-
 The PCB can be ordered with the gerbers files found [here](https://github.com/sd2psx/pcb/releases/tag/rev1). It is recommended to order fully populated PCBs, as some components are very fine pitched.
 
-## PCBs
+# PCBs
 
 If you want to order your PCBs from [JLCPCB](https://jlcpcb.com):
 
@@ -35,7 +33,7 @@ If you want to order your PCBs from [JLCPCB](https://jlcpcb.com):
 15. Check if all parts are available - press next
 16. Press "Save to cart"
 
-## Ordering 3D printed cases
+# Ordering 3D printed cases
 
 If you also want to order some 3D printed cases for your PCBs, you can also do this it [JLCPCB](https://jlcpcb.com)
 
@@ -45,7 +43,7 @@ If you also want to order some 3D printed cases for your PCBs, you can also do t
 4. Choose the material. If using Resin, "LEDO 6060 Resin" had good results. If using Nylon, PA12-HP has good results as well.
 5. Add a product description
 
-## OLED Screens
+# OLED Screens
 
 The OLED screens of the sd2psx units are not pre asembled, as they are through hole components you have to order separately.
 
@@ -54,3 +52,6 @@ Make sure to order the "New" version in this offer, as the other OLEDs may eithe
 
 ![OLED](images/OLED_reference.png)
 
+# Self-Print a Case
+
+[john3d](https://www.printables.com/model/315588-sd2psx-case) created a case that is easily printable with FDM printers.
