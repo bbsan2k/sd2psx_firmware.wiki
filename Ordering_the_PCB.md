@@ -45,3 +45,12 @@ If you also want to order some 3D printed cases for your PCBs, you can also do t
 4. Choose the material. If using Resin, "LEDO 6060 Resin" had good results. If using Nylon, PA12-HP has good results as well.
 5. Add a product description
 
+## OLED Screens
+
+The OLED screens of the sd2psx units are not pre asembled, as they are through hole components you have to order separately.
+
+By the time of writing, this [AliExpress offer](https://de.aliexpress.com/item/32638662748.html?spm=a2g0o.order_list.order_list_main.5.717b5c5fEMXcaV&gatewayAdapt=glo2deu) was still active. 
+Make sure to order the "New" version in this offer, as the other OLEDs may either not fit the case or use different connection types.
+
+![OLED](images/OLED_reference.png)
+
